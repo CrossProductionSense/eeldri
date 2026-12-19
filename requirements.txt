@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+dash>=2.16.0
+dash-bootstrap-components>=1.6.0
+plotly>=5.20.0
+qiskit>=1.0.0
+qiskit-aer>=0.14.0
+qiskit-qasm3-import>=0.5.0
+numpy>=1.24.0
+scipy>=1.10.0
+gunicorn>=21.0.0
